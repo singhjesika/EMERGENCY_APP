@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Police",
+    "number": "100",
+    "email": ""
+  },
+  {
+    "name": "Ambulance",
+    "number": "102",
+    "email": ""
+  },
+  {
+    "name": "Fire",
+    "number": "101",
+    "email": ""
+  },
+  {
+    "name": "Emergency Contact",
+    "number": "",
+    "email": "your@email.com"
+  }
+]
